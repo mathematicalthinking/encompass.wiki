@@ -1,0 +1,13 @@
+- Users be able to change org or have multiple - this should send request to admin/pdamin
+- Be able to add a section to a workspace
+- Combined workspace (Parent and children)
+  - Have left panel that allows you to click through all child workspaces and view them
+  - Joined workspace would have different folder view
+    - It would have a folder group for each of the child workspaces that you can look at
+  - Ideal workflow to provide feedback on work in assigned workspaces
+- Import/upload work not being dependent on having a class, you can do a single user or just be able to type string student names for the work vs having to use encompass usernames 
+- When adding someone to workspace - be able to add anyone no matter the account type?
+- Workspace submission view auto fit image to width and have option to click and expand image to full screen view or open in pop up. Make selections on scaled down version but always be able to see the image larger if you want.
+- Create report from folder based off taggings. 
+- After all work to assignment is completed, Anthony would make a workspace and then make it available to an org, and then students would copy the workspace for themselves
+- Be able to give feedback to other users from a workspace and see it in the response tab
